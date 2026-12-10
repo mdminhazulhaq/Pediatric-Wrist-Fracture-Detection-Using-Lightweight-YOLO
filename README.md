@@ -1,4 +1,4 @@
-# Pediatric Wrist Fracture Detection with YOLOv8
+# Pediatric Wrist Fracture Detection Using Lightweight YOLOv8 Model Under Resource-Constrained Devices
 
 **Attention-enhanced YOLOv8n for pediatric wrist fracture detection from X-ray images using the GRAZPEDWRI-DX dataset, evaluated on NVIDIA RTX 3070 and Jetson Nano.**
 
