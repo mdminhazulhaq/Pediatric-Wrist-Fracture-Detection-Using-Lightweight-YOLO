@@ -69,11 +69,11 @@ The proposed model achieved higher precision, recall, F1-score, and mAP50 than t
 
 ## Qualitative Detection Results
 
-The following figure shows representative detection outputs from the GRAZPEDWRI-DX wrist X-ray experiments. The original figure identifies example groups as (a) fracture and text, and (b) soft tissue, pronator sign, fracture, and text.
+The following figure presents representative detection results of the baseline YOLOv8n and the proposed attention-enhanced model on the GRAZPEDWRI-DX pediatric wrist X-ray dataset.
 
-![Representative pediatric wrist X-ray detection results](results/detection_comparison.png)
+![Pediatric wrist fracture detection comparison](Picture1.jpg)
 
-*Figure 1. Representative detection results on the GRAZPEDWRI-DX wrist X-ray dataset. Panel labels (a) and (b) are retained from the original figure.*
+*Figure 1. Detection results on the GRAZPEDWRI-DX wrist X-ray dataset: (a) fracture and text; (b) soft tissue, pronator sign, fracture, and text.*
 
 ## Embedded Deployment
 
