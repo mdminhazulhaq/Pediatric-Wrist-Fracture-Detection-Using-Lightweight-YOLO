@@ -95,7 +95,7 @@ This research was presented at the **4th International Orthopaedic Postgraduate 
 
 **Presentation title:** *Lightweight YOLOv8 with Attention-Enhanced Backbone for Real-Time Pediatric Wrist Fracture Detection Using Resource Constrained Device.*
 
-[View the IOPS4 First Prize Oral Presentation certificate (PDF)](assets/iops4_first_prize_certificate.pdf)
+[View the IOPS4 First Prize Oral Presentation Certificate (PDF)](Best_Presenter_Award_IOPS.pdf)
 
 ## Code Availability
 
